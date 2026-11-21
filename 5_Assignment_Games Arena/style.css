@@ -1,0 +1,72 @@
+/******************Nav Bar********************/
+.container-fluid {
+    font-family: 'Chakra Petch', monospace;
+    font-style: normal;
+    font-weight: 400;
+}
+
+.navbar-brand {
+    color: #C9FB1C;
+}
+
+.right-navbar a {
+    background-color: #C9FB1C;
+    color: black;
+    font-weight: 650;
+}
+
+.navbar-nav .nav-link.active {
+    color: #C9FB1C;
+}
+
+/***************Home-Section****************/
+
+
+.home {
+    background-image:  linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url(./images/hero-bg.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.home-text-gaming {
+    color: #C9FB1C;
+}
+
+.home-text-button-watch-tournaments {
+    color: #C9FB1C;
+    border: 2px solid #C9FB1C;
+    transition: background-color 0.3s, color 0.3s;
+
+}
+
+.home-text-button-watch-tournaments:hover {
+    background-color: #C9FB1C;
+    color: black;
+}
+
+.home-text-button-Start-Gaming {
+    background-color: #C9FB1C;
+    color: black;
+    border-color: 2px solid #C9FB1C;
+}
+
+.home .image {
+    max-height: 390px;
+    object-fit: cover;
+}   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
