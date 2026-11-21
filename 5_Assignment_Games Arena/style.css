@@ -1,29 +1,45 @@
 /******************Nav Bar********************/
-.container-fluid {
-    font-family: 'Chakra Petch', monospace;
-    font-style: normal;
-    font-weight: 400;
+body {
+    font-family: 'Chakra Petch', sans-serif;
+    background-color: #11151d;
 }
 
-.navbar-brand {
+h1, h2, h3 {
+    font-family: 'Days One', sans-serif;
+}
+
+section {
+    scroll-margin-top: 65px;
+}
+
+.navbar {
+    background-color: #11151d;
+}
+
+.navbar-brand, .navbar-brand:hover, .navbar-nav .nav-link.active, .arena-color {
     color: #C9FB1C;
 }
 
-.right-navbar a {
-    background-color: #C9FB1C;
-    color: black;
-    font-weight: 650;
+.btn-arena {
+    --bs-btn-bg: #C9FB1C;
+    --bs-btn-color: #11151d;
+    --bs-btn-hover-bg: #e0ff72;
+    --bs-btn-hover-color: #11151d;
 }
 
-.navbar-nav .nav-link.active {
-    color: #C9FB1C;
+.btn-arena-outline {
+    --bs-btn-border-color: #C9FB1C;
+    --bs-btn-color: #C9FB1C;
+    --bs-btn-hover-bg: #C9FB1C;
+    --bs-btn-hover-color: #11151d;
 }
 
 /***************Home-Section****************/
 
 
 .home {
-    background-image:  linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url(./images/hero-bg.jpg);
+    margin-top: 55px;
+    background-image: linear-gradient(rgba(17, 21, 29, 0.82), rgba(17, 21, 29, 0.88)), url(./images/hero-bg.jpg);
     background-size: cover;
     background-position: center;
 }
@@ -32,41 +48,69 @@
     color: #C9FB1C;
 }
 
-.home-text-button-watch-tournaments {
-    color: #C9FB1C;
-    border: 2px solid #C9FB1C;
-    transition: background-color 0.3s, color 0.3s;
-
-}
-
-.home-text-button-watch-tournaments:hover {
-    background-color: #C9FB1C;
-    color: black;
-}
-
-.home-text-button-Start-Gaming {
-    background-color: #C9FB1C;
-    color: black;
-    border-color: 2px solid #C9FB1C;
-}
-
 .home .image {
-    max-height: 390px;
+    max-height: 410px;
     object-fit: cover;
-}   
+    border: 3px solid #C9FB1C;
+}
 
+.player-count, .service-card, .contact-card, .game-card {
+    background-color: #202735;
+}
 
+.section-heading {
+    border-left: 3px solid #C9FB1C;
+    padding-left: 16px;
+}
 
+.section-label {
+    color: #C9FB1C;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
 
+.game-card .card-img-top {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
 
+.service-card, #what-we-do .col > img {
+    aspect-ratio: 1;
+}
 
+.service-icon {
+    color: #C9FB1C;
+    background-color: #11151d;
+}
 
+.logo-strip {
+    background-color: #1b232d;
+}
 
+.logo-row img {
+    width: 82px;
+    height: 82px;
+    object-fit: cover;
+}
 
+.team-card img {
+    height: 300px;
+    filter: grayscale(85%);
+}
 
+.team-card:hover img {
+    filter: grayscale(0);
+}
 
+.team-info {
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.95));
+}
 
+.contact-section {
+    background-color: #171e2a;
+}
 
-
-
-
+.community {
+    color: #11151d;
+    background-color: #C9FB1C;
+}
