@@ -5,6 +5,7 @@
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>Games Arena</title>
+        <link rel="icon" type="image/svg+xml" href="./images/favicon.svg">
 
 
         <!--------------------Font-------------------------->
@@ -12,6 +13,8 @@
             href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap"
             rel="stylesheet">
         <link href="https://fonts.googleapis.com/css2?family=Days+One&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.7.2/css/all.min.css"
+            integrity="sha384-nRgPTkuX86pH8yjPJUAFuASXQSSl2/bBUiNV47vSYpKFxHJhbcrGnmlYpYJMeD7a" crossorigin="anonymous">
         <!--------------------Bootstrap-------------------------->
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
             integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
@@ -22,19 +25,21 @@
     </head>
 
 
-    <body data-bs-theme="dark" data-bs-spy="scroll" data-bs-target="#navbarContent">
+    <body data-bs-theme="dark" data-bs-spy="scroll" data-bs-target="#arena-nav-links">
 
 
         <!---------------- Nav bar -------------------->
 
-        <nav id="navbarContent" class="navbar navbar-expand-lg fixed-top border-bottom py-2"
+        <nav id="navbarContent" class="navbar navbar-expand-lg sticky-top border-bottom py-2"
             data-bs-theme="dark">
 
 
-            <div class="container">
+            <div class="container-fluid arena-container">
 
 
-                <a class="navbar-brand fw-bold fs-5" href="#home">GameArena</a>
+                <a class="navbar-brand fw-bold fs-5 me-lg-4" href="#home">
+                    <i class="fa-solid fa-gamepad me-2" aria-hidden="true"></i>GameArena
+                </a>
 
 
                 <button class="navbar-toggler border-0 " type="button" data-bs-toggle="collapse"
@@ -47,7 +52,7 @@
                 <div class="collapse navbar-collapse" id="navbarSupportedContent">
 
 
-                    <ul class="navbar-nav me-auto mb-2 mb-lg-0 text-capitalize">
+                    <ul id="arena-nav-links" class="navbar-nav me-auto mb-2 mb-lg-0 gap-lg-2 text-capitalize">
 
 
                         <li class="nav-item">
@@ -73,8 +78,15 @@
                             <a class="nav-link" href="#contact-us">Contact Us</a>
                         </li>
                     </ul>
-                    <div class="right-navbar">
-                        <a class="btn ps-3 pe-3 w-100" href="#contact-us">Contact</a>
+                    <div class="right-navbar d-flex align-items-center gap-3 py-2">
+                        <a class="link-light fs-5" href="#tournaments" aria-label="Tournament updates">
+                            <i class="fa-regular fa-bell" aria-hidden="true"></i>
+                        </a>
+                        <a class="link-light fs-5" href="#contact-us" aria-label="Contact us">
+                            <i class="fa-regular fa-comment-dots" aria-hidden="true"></i>
+                        </a>
+                        <button class="btn btn-arena px-4 fw-bold" type="button" data-bs-toggle="modal"
+                            data-bs-target="#sign-in">Sign In</button>
                     </div>
                 </div>
             </div>
@@ -86,16 +98,16 @@
 
 
         <section class="home d-flex align-items-center py-5" id="home">
-            <div class="container">
+            <div class="container-fluid arena-container">
                 <div class="row gx-4 gy-5 align-items-center">
 
                     <div class="col-12 col-lg-6">
                         <div class="home-text text-center text-lg-start">
-                            <h1 class="display-3 mb-4">THE ULTIMATE
-                                <span class="home-text-gaming">GAMING</span>
+                            <h1 class="mb-4">THE ULTIMATE
+                                <span class="home-text-gaming d-block">GAMING</span>
                                 EXPERIENCE</h1>
 
-                            <p class="text-white">Join millions of gamers worldwide in the most competitive eSports tournaments. Experience
+                            <p class="text-light lh-lg">Join millions of gamers worldwide in the most competitive eSports tournaments. Experience
                                 next-level
                                 gaming
                                 with cutting-edge technology and endless possibilities.</p>
@@ -112,9 +124,12 @@
                         <div class="home-picture position-relative">
                             <img class="w-100 rounded-3 image" src="./images/hero-img.png"
                                 alt="Gaming desk with three monitors">
-                            <div class="player-count rounded-3 px-4 py-2 position-absolute bottom-0 end-0 m-3">
-                                <small class="text-body-secondary d-block">Active Players</small>
-                                <strong class="arena-color fs-5">2.5M+</strong>
+                            <div class="player-count border rounded-3 d-flex align-items-center gap-3 p-3 position-absolute">
+                                <i class="fa-solid fa-trophy arena-color fs-5" aria-hidden="true"></i>
+                                <div>
+                                    <small class="text-body-secondary d-block">Active Players</small>
+                                    <strong class="fs-5">2.5M+</strong>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -430,13 +445,13 @@
                 <div class="row row-cols-2 row-cols-lg-4 g-3">
                     <div class="col">
                         <div class="service-card border rounded-3 h-100 d-flex flex-column align-items-center justify-content-center text-center p-2">
-                            <span class="service-icon rounded-3 px-3 py-2 fs-4 mb-3" aria-hidden="true">▣</span>
+                            <span class="service-icon rounded-3 px-3 py-2 fs-4 mb-3" aria-hidden="true"><i class="fa-solid fa-desktop"></i></span>
                             <h3 class="h6 mb-0">PC Game<br>Development</h3>
                         </div>
                     </div>
                     <div class="col">
                         <div class="service-card border rounded-3 h-100 d-flex flex-column align-items-center justify-content-center text-center p-2">
-                            <span class="service-icon rounded-3 px-3 py-2 fs-4 mb-3" aria-hidden="true">▯</span>
+                            <span class="service-icon rounded-3 px-3 py-2 fs-4 mb-3" aria-hidden="true"><i class="fa-solid fa-mobile-screen-button"></i></span>
                             <h3 class="h6 mb-0">Mobile Game<br>Development</h3>
                         </div>
                     </div>
@@ -445,13 +460,13 @@
                     </div>
                     <div class="col">
                         <div class="service-card border rounded-3 h-100 d-flex flex-column align-items-center justify-content-center text-center p-2">
-                            <span class="service-icon rounded-3 px-3 py-2 fs-4 mb-3" aria-hidden="true">◉</span>
+                            <span class="service-icon rounded-3 px-3 py-2 fs-4 mb-3" aria-hidden="true"><i class="fa-solid fa-vr-cardboard"></i></span>
                             <h3 class="h6 mb-0">AR/VR<br>Solutions</h3>
                         </div>
                     </div>
                     <div class="col">
                         <div class="service-card border rounded-3 h-100 d-flex flex-column align-items-center justify-content-center text-center p-2">
-                            <span class="service-icon rounded-3 px-3 py-2 fs-4 mb-3" aria-hidden="true">◇</span>
+                            <span class="service-icon rounded-3 px-3 py-2 fs-4 mb-3" aria-hidden="true"><i class="fa-solid fa-cubes"></i></span>
                             <h3 class="h6 mb-0">AR/VR<br>Design</h3>
                         </div>
                     </div>
@@ -460,13 +475,13 @@
                     </div>
                     <div class="col">
                         <div class="service-card border rounded-3 h-100 d-flex flex-column align-items-center justify-content-center text-center p-2">
-                            <span class="service-icon rounded-3 px-3 py-2 fs-4 mb-3" aria-hidden="true">✦</span>
+                            <span class="service-icon rounded-3 px-3 py-2 fs-4 mb-3" aria-hidden="true"><i class="fa-brands fa-playstation"></i></span>
                             <h3 class="h6 mb-0">PS4 Game<br>Development</h3>
                         </div>
                     </div>
                     <div class="col">
                         <div class="service-card border rounded-3 h-100 d-flex flex-column align-items-center justify-content-center text-center p-2">
-                            <span class="service-icon rounded-3 px-3 py-2 fs-4 mb-3" aria-hidden="true">⬡</span>
+                            <span class="service-icon rounded-3 px-3 py-2 fs-4 mb-3" aria-hidden="true"><i class="fa-solid fa-cube"></i></span>
                             <h3 class="h6 mb-0">3D<br>Modeling</h3>
                         </div>
                     </div>
@@ -645,17 +660,17 @@
                 <div class="row g-4">
                     <div class="col-lg-6 d-flex flex-column gap-3">
                         <div class="contact-card rounded-3 p-4">
-                            <h3 class="h5 mb-2">Our Location</h3>
+                            <h3 class="h5 mb-2"><i class="fa-solid fa-location-dot arena-color me-2" aria-hidden="true"></i>Our Location</h3>
                             <p class="text-body-secondary mb-0">123 Gaming Street, Esports City, EC 12345</p>
                         </div>
 
                         <div class="contact-card rounded-3 p-4">
-                            <h3 class="h5 mb-2">Phone Number</h3>
+                            <h3 class="h5 mb-2"><i class="fa-solid fa-phone arena-color me-2" aria-hidden="true"></i>Phone Number</h3>
                             <a class="link-light link-underline-opacity-0" href="tel:+15551234567">+1 (555) 123-4567</a>
                         </div>
 
                         <div class="contact-card rounded-3 p-4">
-                            <h3 class="h5 mb-2">Email Address</h3>
+                            <h3 class="h5 mb-2"><i class="fa-solid fa-envelope arena-color me-2" aria-hidden="true"></i>Email Address</h3>
                             <a class="link-light link-underline-opacity-0" href="mailto:contact@gamearena.com">contact@gamearena.com</a>
                         </div>
 
@@ -708,7 +723,7 @@
                                 </div>
 
                                 <div class="col-12">
-                                    <button class="btn btn-arena w-100 py-2 fw-bold" type="submit">Open Email App</button>
+                                    <button class="btn btn-arena w-100 py-2 fw-bold" type="submit">Open Email App <i class="fa-solid fa-paper-plane ms-2" aria-hidden="true"></i></button>
                                 </div>
                             </div>
                         </form>
@@ -721,7 +736,7 @@
             <div class="container">
                 <div class="row row-cols-2 row-cols-lg-4 g-4">
                     <div class="col">
-                        <a class="arena-color fw-bold fs-5 text-decoration-none" href="#home">GameArena</a>
+                        <a class="arena-color fw-bold fs-5 text-decoration-none" href="#home"><i class="fa-solid fa-gamepad me-2" aria-hidden="true"></i>GameArena</a>
                         <p class="text-body-secondary mt-2 mb-0">A place for competitive gaming, esports tournaments and the gaming community.</p>
                     </div>
                     <div class="col">
@@ -744,6 +759,21 @@
             </div>
         </footer>
 
+
+
+        <div class="modal fade" id="sign-in" tabindex="-1" aria-labelledby="sign-in-title" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2 class="modal-title h5" id="sign-in-title">Sign In</h2>
+                        <button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p class="mb-0">Account sign-in is unavailable in this demo.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
 
 
             <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"

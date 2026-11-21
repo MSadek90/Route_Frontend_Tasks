@@ -9,11 +9,17 @@ h1, h2, h3 {
 }
 
 section {
-    scroll-margin-top: 65px;
+    scroll-margin-top: 72px;
 }
 
 .navbar {
-    background-color: #11151d;
+    background-color: #0e1218;
+}
+
+.arena-container {
+    max-width: 1240px;
+    padding-right: 24px;
+    padding-left: 24px;
 }
 
 .navbar-brand, .navbar-brand:hover, .navbar-nav .nav-link.active, .arena-color {
@@ -25,6 +31,8 @@ section {
     --bs-btn-color: #11151d;
     --bs-btn-hover-bg: #e0ff72;
     --bs-btn-hover-color: #11151d;
+    --bs-btn-active-bg: #b7e318;
+    --bs-btn-active-color: #11151d;
 }
 
 .btn-arena-outline {
@@ -38,10 +46,15 @@ section {
 
 
 .home {
-    margin-top: 55px;
-    background-image: linear-gradient(rgba(17, 21, 29, 0.82), rgba(17, 21, 29, 0.88)), url(./images/hero-bg.jpg);
+    min-height: 530px;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.78), rgba(0, 0, 0, 0.78)), url(./images/hero-bg.jpg);
     background-size: cover;
     background-position: center;
+}
+
+.home h1 {
+    font-size: clamp(1.85rem, 4.3vw, 3.75rem);
+    line-height: 1.2;
 }
 
 .home-text-gaming {
@@ -49,12 +62,24 @@ section {
 }
 
 .home .image {
-    max-height: 410px;
+    aspect-ratio: 3 / 2;
     object-fit: cover;
     border: 3px solid #C9FB1C;
 }
 
-.player-count, .service-card, .contact-card, .game-card {
+.player-count {
+    left: -12px;
+    bottom: -14px;
+    background-color: #0e1218;
+}
+
+@media (max-width: 991.98px) {
+    .home h1 {
+        font-size: clamp(1.85rem, 6.75vw, 3rem);
+    }
+}
+
+.service-card, .contact-card, .game-card {
     background-color: #202735;
 }
 
