@@ -1,0 +1,1243 @@
+* {
+    box-sizing: border-box;
+}
+
+.navbar {
+    background-color: white;
+}
+
+.navbar-brand {
+    font-size: 24px;
+    line-height: 32px;
+    font-weight: 700;
+
+}
+
+.navbar-item li {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+}
+
+.navbar-toggler {
+    border: 0;
+    font-size: 1rem;
+
+}
+
+
+/************Main - Properties *************************/
+.Properties-menu {
+    border: 0;
+    border-radius: 8px;
+    padding: 24px;
+}
+
+.Properties-menu a {
+    text-decoration: none;
+}
+
+.Properties-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #111827;
+    margin-bottom: 16px;
+}
+
+
+/**********Sub_1 - Featured Properties***********************/
+.Featured-item {
+    padding: 12px;
+    border-radius: 8px;
+    transition: background-color 0.2s;
+}
+
+.Featured-item:hover {
+    background-color: #f9fafb;
+}
+
+.Featured-img {
+    width: 64px;
+    height: 64px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.Featured-name {
+    font-size: 14px;
+    font-weight: 500;
+    color: #111827;
+    margin: 0;
+}
+
+.Featured-info {
+    font-size: 14px;
+    color: #6b7280;
+    margin: 0;
+}
+
+
+/***************Sub_2 - propeties Types*************************/
+.Type-item {
+    color: #4b5563;
+    transition: color 0.5s;
+}
+
+.Type-item:hover {
+    color: #7c3aed;
+}
+
+.Type-item i {
+    width: 20px;
+    margin-right: 12px;
+    color: #9ca3af;
+}
+
+
+/***************Sub_3 Property Location******************/
+.Location-card {
+    position: relative;
+    height: 80px;
+    padding: 16px;
+    border-radius: 12px;
+    overflow: hidden;
+    background-size: cover;
+    background-position: center;
+}
+
+.Location-card::before {
+    content: "";
+    position: absolute;
+    background: linear-gradient(to right, #4c1d95, #581c87);
+    opacity: 0.6;
+    transition: opacity 0.3s;
+    inset: 0;
+}
+
+.Location-card:hover::before {
+    opacity: 0.7;
+}
+
+.Location-card p {
+    position: relative;
+    margin: 0;
+}
+
+.Location-name {
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.Location-count {
+    color: #ddd6fe;
+    font-size: 14px;
+}
+
+.New-York {
+    background-image: url('./Elite Homes Images/new-york.jpeg');
+}
+
+.Los-Angeles {
+    background-image: url('./Elite Homes Images/los-angeles.jpeg');
+}
+
+.Miami {
+    background-image: url('./Elite Homes Images/miami.jpeg');
+}
+
+/**************Sub_4 Resources*********/
+.Resource-card {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    padding: 20px;
+    border: 1px solid;
+    border-radius: 12px;
+    transition: border-color 0.3s;
+}
+
+.Resource-card::after {
+    content: "";
+    position: absolute;
+    top: -64px;
+    right: -64px;
+    width: 128px;
+    height: 128px;
+    border-radius: 50%;
+    opacity: 0.5;
+    transition: opacity 0.3s;
+}
+
+.Resource-card:hover::after {
+    opacity: 0.7;
+}
+
+.Resource-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    font-size: 18px;
+}
+
+.Resource-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #111827;
+    margin: 0 0 0 12px;
+    transition: color 0.2s;
+}
+
+.Resource-text {
+    color: #4b5563;
+    margin: 0;
+}
+
+.Resource-more {
+    display: block;
+    margin-top: 12px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.Resource-more i {
+    margin-left: 8px;
+    transition: transform 0.2s;
+}
+
+.Resource-card:hover .Resource-more i {
+    transform: translateX(4px);
+}
+
+.Resource-card-1 {
+    border-color: #ede9fe;
+}
+
+.Resource-card-1:hover {
+    border-color: #ddd6fe;
+}
+
+.Resource-card-1::after {
+    background: linear-gradient(to bottom right, #ede9fe, #f5f3ff);
+}
+
+.Resource-card-1 .Resource-icon {
+    background-color: #ede9fe;
+    color: #7c3aed;
+}
+
+.Resource-card-1 .Resource-more,
+.Resource-card-1:hover .Resource-title {
+    color: #7c3aed;
+}
+
+.Resource-card-2 {
+    border-color: #dcfce7;
+}
+
+.Resource-card-2:hover {
+    border-color: #bbf7d0;
+}
+
+.Resource-card-2::after {
+    background: linear-gradient(to bottom right, #dcfce7, #f0fdf4);
+}
+
+.Resource-card-2 .Resource-icon {
+    background-color: #dcfce7;
+    color: #16a34a;
+}
+
+.Resource-card-2 .Resource-more,
+.Resource-card-2:hover .Resource-title {
+    color: #16a34a;
+}
+
+.Resource-card-3 {
+    border-color: #f3e8ff;
+}
+
+.Resource-card-3:hover {
+    border-color: #e9d5ff;
+}
+
+.Resource-card-3::after {
+    background: linear-gradient(to bottom right, #f3e8ff, #faf5ff);
+}
+
+.Resource-card-3 .Resource-icon {
+    background-color: #f3e8ff;
+    color: #9333ea;
+}
+
+.Resource-card-3 .Resource-more,
+.Resource-card-3:hover .Resource-title {
+    color: #9333ea;
+}
+
+@media screen and (max-width: 998px) {
+    .navbar-collapse {
+        border-top: 1px solid black;
+        margin-inline: -60px;
+        padding-inline: 60px;
+
+    }
+
+    .Properties-menu {
+        max-height: 400px;
+        overflow-y: auto;
+        padding: 8px;
+        box-shadow: none;
+    }
+}
+
+@media screen and (min-width: 992px) {
+    .navbar .Properties-menu {
+        width: 1200px;
+        max-width: 95%;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+}
+
+
+/********************Home Page****************/
+.home-page {
+    background-image: linear-gradient(to right, #4d179acc, #59168bcc), url("./Elite-Homes-Images/hero-bg-img.png");
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding-top: 130px;
+}
+
+.home-container {}
+
+.home-container h2 {
+    font-size: 60px;
+    line-height: 75px;
+    font-weight: 700;
+}
+
+.home-container>p {
+    font-size: 20px;
+    line-height: 33px;
+    font-weight: 400;
+    width: 70%;
+    margin: auto;
+
+}
+
+.Location-field {
+    position: relative;
+}
+
+.Stat-label{
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 400;
+}
+
+.Stat-number{
+    margin-bottom: 0;
+    font-size: 30px;
+    line-height: 36px;
+    font-weight: 700;
+}
+
+.Search-btn{
+    background-color: #9415FB;
+    transition: background-color .3s;
+}
+
+.Search-btn:hover{
+    background-color: #720bc7;
+}
+@media screen and (max-width:998px) {
+.home-container h2 {
+    font-size: 48px;
+    line-height: 60px;
+    font-weight: 700;
+}
+    
+}
+
+@media screen and (max-width:998px) {
+.home-container p {
+    font-size: 20px;
+    line-height: 33px;
+    font-weight: 400;
+}
+    
+}
+
+
+/*******************Section_2***********/
+/*****************Featured Property**********/
+.card-featured-text{
+    background-color: #7F22FE;
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 500;
+}
+
+.card-new-listing{
+    background-color: #16a34a;
+}
+
+.card-price-drop{
+    background-color: #d97706;
+}
+
+.card-heart{
+    background-color: rgba(255, 255, 255, 0.9);
+    color: #4b5563;
+    line-height: 1;
+    transition: color 0.2s;
+}
+
+.card-heart:hover{
+    color: #ef4444;
+}
+
+.card-photos{
+    background-color: rgba(0, 0, 0, 0.7);
+    font-size: 14px;
+    line-height: 20px;
+}
+
+.card-img-top{
+    transition: transform 0.3s;
+}
+
+.card:hover .card-img-top{
+    transform: scale(1.1);
+}
+
+.card-price{
+    font-size: 30px;
+    line-height: 36px;
+    color: #7c3aed;
+}
+
+.card-sqft{
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.card-details{
+    color: #4b5563;
+}
+
+.card-name{
+    color: #1f2937;
+}
+
+.card-address{
+    color: #4b5563;
+}
+
+.card-agent-img{
+    width: 32px;
+    height: 32px;
+}
+
+.card-agent-name{
+    font-size: 14px;
+    color: #4b5563;
+}
+
+.card-tour-btn{
+    background-color: #ede9fe;
+    color: #7c3aed;
+    font-size: 14px;
+    transition: background-color 0.2s;
+}
+
+.card-tour-btn:hover{
+    background-color: #ddd6fe;
+}
+
+/*******************Section_3***********/
+/*****************Our Services**********/
+.our-services{
+    padding: 80px 0;
+}
+
+.Services-header{
+    margin-bottom: 64px;
+}
+
+.Services-line{
+    width: 64px;
+    height: 2px;
+    background-image: linear-gradient(to right, transparent, #8b5cf6, #7c3aed);
+}
+
+.Services-line-right{
+    background-image: linear-gradient(to left, transparent, #a855f7, #7c3aed);
+}
+
+.Services-badge{
+    font-size: 12px;
+    letter-spacing: 0.05em;
+    color: #6d28d9;
+    background-image: linear-gradient(to right, #f5f3ff, #faf5ff);
+    border: 2px solid #ddd6fe;
+}
+
+.Services-title{
+    font-size: 48px;
+    font-weight: 900;
+}
+
+.Services-title-text{
+    background-image: linear-gradient(to right, #7c3aed, #9333ea, #f59e0b);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.Services-subtitle{
+    font-size: 20px;
+    color: #4b5563;
+    max-width: 672px;
+}
+
+.Services-content{
+    max-width: 1152px;
+}
+
+.Services-tabs{
+    border-bottom: 1px solid #e5e7eb;
+    margin-bottom: 32px;
+}
+
+.our-services .nav-link{
+    color: #4b5563;
+    transition: all 0.2s;
+}
+
+.our-services .nav-link:hover{
+    color: #7c3aed;
+    border-bottom-color: #c4b5fd;
+}
+
+.our-services .nav-link.active{
+    color: #7c3aed;
+    border-bottom-color: #7c3aed;
+    background-color: #f5f3ff;
+}
+
+@media screen and (max-width:998px) {
+    .Services-title{
+        font-size: 36px;
+    }
+}
+
+.Service-title{
+    font-size: 30px;
+    color: #111827;
+}
+
+.Service-text{
+    font-size: 18px;
+    color: #4b5563;
+    margin-bottom: 32px;
+}
+
+.Service-icon{
+    width: 44px;
+    height: 44px;
+    background-color: #ede9fe;
+    color: #7c3aed;
+}
+
+.Service-feature-title{
+    font-size: 20px;
+    color: #111827;
+}
+
+.Service-feature-text{
+    color: #4b5563;
+}
+
+.Service-btn{
+    background-color: #7c3aed;
+    padding: 16px 32px;
+    margin-top: 8px;
+    transition: background-color 0.2s;
+}
+
+.Service-btn:hover{
+    background-color: #6d28d9;
+}
+
+.Service-img{
+    height: 384px;
+}
+
+.Success-rate{
+    bottom: -24px;
+    left: 0;
+}
+
+.Success-number{
+    font-size: 24px;
+    color: #7c3aed;
+}
+
+.Success-text{
+    color: #4b5563;
+}
+
+/*******************Section_4***********/
+/*****************Testimonials**********/
+.Testimonials{
+    padding: 80px 0;
+    background-image: linear-gradient(to right, #4c1d95, #581c87);
+}
+
+.Testimonials-header{
+    margin-bottom: 64px;
+}
+
+.Testimonials-line{
+    width: 64px;
+    height: 2px;
+    background-image: linear-gradient(to right, transparent, #fbbf24, #f59e0b);
+}
+
+.Testimonials-line-right{
+    background-image: linear-gradient(to left, transparent, #e879f9, #f59e0b);
+}
+
+.Testimonials-badge{
+    font-size: 12px;
+    line-height: 16px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    color: #6d28d9;
+    background-image: linear-gradient(to right, #f5f3ff, #faf5ff);
+    border: 2px solid #ddd6fe;
+}
+
+.Testimonials-title{
+    font-size: 48px;
+    line-height: 48px;
+    font-weight: 900;
+    color: white;
+}
+
+.Testimonials-subtitle{
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: 400;
+    color: #ddd6fe;
+    max-width: 672px;
+}
+
+.Testimonials-content{
+    max-width: 1152px;
+}
+
+.Testimonial-card{
+    max-width: 896px;
+    padding: 32px;
+}
+
+.Testimonial-stars{
+    color: #fbbf24;
+    font-size: 20px;
+    line-height: 28px;
+}
+
+.Testimonial-rating{
+    color: #4b5563;
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 500;
+}
+
+.Testimonial-text{
+    font-size: 20px;
+    line-height: 32px;
+    font-weight: 400;
+    color: #374151;
+    margin-bottom: 32px;
+}
+
+.Testimonial-img{
+    width: 64px;
+    height: 64px;
+}
+
+.Testimonial-name{
+    font-size: 18px;
+    line-height: 28px;
+    font-weight: 700;
+    color: #111827;
+}
+
+.Testimonial-role{
+    color: #4b5563;
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 400;
+}
+
+.Testimonial-deal{
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 400;
+    color: #6b7280;
+}
+
+.Testimonials-dots{
+    position: static;
+    margin: 32px 0 0;
+}
+
+.Testimonials-dots button{
+    width: 12px !important;
+    height: 12px !important;
+    margin: 0 4px !important;
+    border: 0 !important;
+    border-radius: 50%;
+    opacity: 0.3 !important;
+}
+
+.Testimonials-dots .active{
+    opacity: 1 !important;
+}
+
+.Testimonials-arrow{
+    width: 48px;
+    height: 48px;
+    top: 50%;
+    bottom: auto;
+    transform: translateY(-50%);
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    opacity: 1;
+    transition: background-color 0.3s;
+}
+
+.Testimonials-arrow:hover{
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+.carousel-control-prev.Testimonials-arrow{
+    left: 16px;
+}
+
+.carousel-control-next.Testimonials-arrow{
+    right: 16px;
+}
+
+@media screen and (min-width: 768px) {
+    .Testimonials-content{
+        padding: 0 80px;
+    }
+}
+
+@media screen and (max-width:998px) {
+    .Testimonials-title{
+        font-size: 36px;
+        line-height: 40px;
+    }
+}
+
+/*******************Section_5***********/
+/*****************FAQ**********/
+.Faq{
+    padding: 80px 0;
+    background-color: #f9fafb;
+}
+
+.Faq-header{
+    margin-bottom: 64px;
+}
+
+.Faq-line{
+    width: 64px;
+    height: 2px;
+    background-image: linear-gradient(to right, transparent, #8b5cf6, #7c3aed);
+}
+
+.Faq-line-right{
+    background-image: linear-gradient(to left, transparent, #a855f7, #7c3aed);
+}
+
+.Faq-badge{
+    font-size: 12px;
+    line-height: 16px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    color: #6d28d9;
+    background-image: linear-gradient(to right, #f5f3ff, #faf5ff);
+    border: 2px solid #ddd6fe;
+}
+
+.Faq-title{
+    font-size: 48px;
+    line-height: 48px;
+    font-weight: 900;
+}
+
+.Faq-title-text{
+    background-image: linear-gradient(to right, #7c3aed, #6d28d9, #9333ea);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.Faq-subtitle{
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: 400;
+    color: #4b5563;
+    max-width: 672px;
+}
+
+.Faq-list{
+    max-width: 896px;
+    --bs-accordion-active-bg: white;
+    --bs-accordion-active-color: #111827;
+    --bs-accordion-btn-focus-box-shadow: none;
+    --bs-accordion-btn-active-icon: var(--bs-accordion-btn-icon);
+}
+
+.Faq-question{
+    padding: 24px 32px;
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: 600;
+    color: #111827;
+    transition: background-color 0.2s;
+}
+
+.Faq-question:hover{
+    background-color: #f9fafb;
+}
+
+.Faq-answer{
+    padding: 24px 32px;
+    font-size: 16px;
+    line-height: 26px;
+    font-weight: 400;
+    color: #4b5563;
+}
+
+/*******************Section_6***********/
+/*****************Contact Us**********/
+.Contact{
+    padding: 96px 0;
+}
+
+.Contact-circle{
+    width: 384px;
+    height: 384px;
+    opacity: 0.5;
+}
+
+.Contact-circle-1{
+    top: -160px;
+    right: -160px;
+    background-color: #ede9fe;
+}
+
+.Contact-circle-2{
+    bottom: -160px;
+    left: -160px;
+    background-color: #f3e8ff;
+}
+
+.Contact-ring{
+    border: 4px solid;
+}
+
+.Contact-ring-1{
+    width: 128px;
+    height: 128px;
+    top: 80px;
+    right: 80px;
+    border-color: #ddd6fe;
+}
+
+.Contact-ring-2{
+    width: 96px;
+    height: 96px;
+    bottom: 128px;
+    left: 128px;
+    border-color: #e9d5ff;
+}
+
+.Contact-header{
+    margin-bottom: 64px;
+}
+
+.Contact-line{
+    width: 64px;
+    height: 2px;
+    background-image: linear-gradient(to right, transparent, #8b5cf6, #7c3aed);
+}
+
+.Contact-line-right{
+    background-image: linear-gradient(to left, transparent, #a855f7, #7c3aed);
+}
+
+.Contact-badge{
+    font-size: 12px;
+    line-height: 16px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    color: #6d28d9;
+    background-color: rgba(255, 255, 255, 0.9);
+    border: 2px solid #ddd6fe;
+}
+
+.Contact-title{
+    font-size: 48px;
+    line-height: 48px;
+    font-weight: 900;
+}
+
+.Contact-title-text{
+    background-image: linear-gradient(to right, #7c3aed, #9333ea, #f59e0b);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.Contact-subtitle{
+    font-size: 20px;
+    line-height: 32px;
+    font-weight: 400;
+    color: #4b5563;
+    max-width: 672px;
+}
+
+.Contact-content{
+    max-width: 1280px;
+}
+
+.Contact-cards{
+    margin-bottom: 64px;
+}
+
+.Contact-card{
+    border: 2px solid #f3f4f6;
+    transition: all 0.3s;
+}
+
+.Contact-card:hover{
+    transform: translateY(-8px);
+}
+
+.Contact-card-icon{
+    width: 64px;
+    height: 64px;
+    font-size: 24px;
+    color: white;
+    transition: transform 0.3s;
+}
+
+.Contact-card:hover .Contact-card-icon{
+    transform: scale(1.1);
+}
+
+.Contact-card-title{
+    font-size: 18px;
+    line-height: 28px;
+    font-weight: 700;
+    color: #111827;
+}
+
+.Contact-card-text{
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 400;
+    color: #4b5563;
+    margin-bottom: 12px;
+}
+
+.Contact-card-link{
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 600;
+}
+
+.Contact-card-1:hover{
+    border-color: #c4b5fd;
+}
+
+.Contact-card-1 .Contact-card-icon{
+    background-image: linear-gradient(to bottom right, #8b5cf6, #7c3aed);
+}
+
+.Contact-card-1 .Contact-card-link{
+    color: #7c3aed;
+}
+
+.Contact-card-2:hover{
+    border-color: #d8b4fe;
+}
+
+.Contact-card-2 .Contact-card-icon{
+    background-image: linear-gradient(to bottom right, #a855f7, #9333ea);
+}
+
+.Contact-card-2 .Contact-card-link{
+    color: #9333ea;
+}
+
+.Contact-card-3:hover{
+    border-color: #f0abfc;
+}
+
+.Contact-card-3 .Contact-card-icon{
+    background-image: linear-gradient(to bottom right, #d946ef, #f59e0b);
+}
+
+.Contact-card-3 .Contact-card-link{
+    color: #db2777;
+}
+
+.Contact-card-4:hover{
+    border-color: #a5b4fc;
+}
+
+.Contact-card-4 .Contact-card-icon{
+    background-image: linear-gradient(to bottom right, #6366f1, #4f46e5);
+}
+
+.Contact-card-4 .Contact-card-link{
+    color: #4f46e5;
+}
+
+.Contact-info{
+    padding: 32px;
+    background-image: linear-gradient(to bottom right, #f9fafb, #f3f4f6);
+}
+
+.Contact-info-heading{
+    font-size: 24px;
+    line-height: 32px;
+    font-weight: 700;
+    color: #111827;
+}
+
+.Contact-info-icon{
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    font-size: 18px;
+}
+
+.Contact-info-icon-1{
+    color: #7c3aed;
+}
+
+.Contact-info-icon-2{
+    color: #9333ea;
+}
+
+.Contact-info-icon-3{
+    color: #db2777;
+}
+
+.Contact-info-icon-4{
+    color: #4f46e5;
+}
+
+.Contact-info-title{
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 600;
+    color: #111827;
+}
+
+.Contact-info-text{
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 400;
+    color: #4b5563;
+}
+
+.Contact-social{
+    padding: 32px;
+    background-image: linear-gradient(to bottom right, #7c3aed, #9333ea);
+}
+
+.Contact-social-title{
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: 700;
+}
+
+.Contact-social-text{
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 400;
+    color: #ede9fe;
+}
+
+.Contact-social-link{
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    font-size: 18px;
+    background-color: rgba(255, 255, 255, 0.2);
+    transition: all 0.3s;
+}
+
+.Contact-social-link:hover{
+    background-color: rgba(255, 255, 255, 0.3);
+    transform: scale(1.1);
+}
+
+.Contact-form-box{
+    padding: 40px;
+    border: 2px solid #f3f4f6;
+}
+
+.Contact-form-title{
+    font-size: 30px;
+    line-height: 36px;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 12px;
+}
+
+.Contact-form-text{
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 400;
+    color: #4b5563;
+    margin-bottom: 32px;
+}
+
+.Contact-label{
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 600;
+    color: #374151;
+}
+
+.Contact-input{
+    padding: 12px 16px;
+    background-color: #f9fafb;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+}
+
+.Contact-input:focus{
+    background-color: white;
+    border-color: #8b5cf6;
+    box-shadow: 0 0 0 2px #8b5cf6;
+}
+
+.Contact-check{
+    background-color: #f5f3ff;
+    border-radius: 12px;
+}
+
+.Contact-check .form-check-input{
+    width: 20px;
+    height: 20px;
+}
+
+.Contact-check .form-check-input:checked{
+    background-color: #7c3aed;
+    border-color: #7c3aed;
+}
+
+.Contact-check-label{
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 400;
+    color: #374151;
+}
+
+.Contact-btn{
+    padding: 16px 32px;
+    border-radius: 12px;
+    font-size: 18px;
+    line-height: 28px;
+    font-weight: 700;
+    background-image: linear-gradient(to right, #7c3aed, #9333ea);
+    transition: transform 0.3s;
+}
+
+.Contact-btn:hover{
+    transform: translateY(-4px);
+}
+
+.Contact-privacy{
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 400;
+    color: #6b7280;
+}
+
+/*******************Footer***********/
+.Footer{
+    background-image: linear-gradient(to right, #4c1d95, #581c87);
+}
+
+.Footer-logo{
+    font-size: 24px;
+    line-height: 32px;
+    font-weight: 700;
+}
+
+.Footer-copy{
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 400;
+    color: #ddd6fe;
+}
+
+.Footer-social-link{
+    width: 40px;
+    height: 40px;
+    background-color: rgba(255, 255, 255, 0.1);
+    transition: all 0.3s;
+}
+
+.Footer-social-link:hover{
+    background-color: #7c3aed;
+    transform: scale(1.1);
+}
+
+.Footer-divider{
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.Footer-made{
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 400;
+    color: #c4b5fd;
+}
+
+.Footer-heart{
+    color: #f87171;
+}
+
+@media screen and (max-width:998px) {
+    .Faq-title,
+    .Contact-title{
+        font-size: 36px;
+        line-height: 40px;
+    }
+
+    .Contact-form-box{
+        padding: 32px;
+    }
+}
