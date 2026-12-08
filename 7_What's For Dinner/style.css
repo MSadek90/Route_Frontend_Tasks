@@ -1,0 +1,351 @@
+:root{
+    --bs-primary: #FE4525;
+}
+
+
+* {
+    box-sizing: border-box;
+}
+
+body{
+    background-image: linear-gradient(to bottom right, #fff7ed, #fffbeb, #fefce8);
+}
+
+.navbar {
+    background-color: white;
+    border-bottom: 1px solid #ffedd5;
+}
+
+.navbar .nav-link,
+.navbar .nav-link.active{
+    color: #4b5563;
+    transition: color 0.3s;
+}
+
+.navbar .nav-link:hover{
+    color: #ea580c;
+}
+
+.logo-icon{
+    background-image: linear-gradient(to bottom right, #f97316, #ef4444);
+    width: 48px;
+    height: 48px;
+}
+.logo-content h2 {
+    font-size: 24px;
+    line-height: 32px;
+    font-weight: 700;
+    color: #111827;
+
+}
+
+.logo-subtext{
+    color: #6b7280;
+}
+
+.navbar-item li {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+}
+
+.navbar-toggler {
+    border: 0;
+    font-size: 1rem;
+
+}
+
+.profile img{
+    width: 40px;
+    height: 40px;
+    border: 2px solid #fdba74;
+}
+
+
+
+/***************Hero***************/
+.hero-page{
+    padding-top: 120px;
+}
+.hero-card {
+    background-color: white;
+    border: 1px solid #ffedd5;
+    border-radius: 24px;
+    width: 90%;
+    max-width: 1280px;
+}
+
+.hero-image{
+    height: 400px;
+}
+
+
+.hero-image-reviews-star{
+    color: #fdc700;
+}
+
+.hero-image-reviews-total{
+    color: #6b7280;
+}
+
+.hero-image-reviews-rating{
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+    color: #111827;
+}
+
+.hero-image-info-label{
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 400;
+    color: #6b7280;
+}
+
+.hero-image-info-value{
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 700;
+    color: #111827;
+}
+
+.hero-image-info i{
+    font-size: 24px;
+}
+
+.hero-image-prep-time i{
+    color: #ff6900;
+}
+
+.hero-image-cook-time i{
+    color: #fb2c36;
+}
+
+.hero-image-servings i{
+    color: #2b7fff;
+}
+
+.hero-badge{
+    font-size: 12px;
+    line-height: 16px;
+    font-weight: 600;
+}
+
+.hero-badge-easy{
+    background-color: #dcfce7;
+    color: #15803d;
+}
+
+.hero-badge-category{
+    background-color: #dbeafe;
+    color: #1d4ed8;
+}
+
+.hero-title{
+    font-size: 36px;
+    line-height: 40px;
+    font-weight: 700;
+    color: #111827;
+}
+
+.hero-description{
+    font-size: 18px;
+    line-height: 28px;
+    font-weight: 400;
+    color: #4b5563;
+}
+
+.hero-action-btn{
+    width: 48px;
+    height: 48px;
+    background-color: #ffedd5;
+    color: #ea580c;
+    transition: background-color 0.3s;
+}
+
+.hero-action-btn:hover{
+    background-color: #fed7aa;
+}
+
+.hero-warning{
+    background-color: #fef2f2;
+    border-left: 4px solid #ef4444;
+}
+
+.hero-warning i{
+    font-size: 20px;
+    color: #ef4444;
+}
+
+.hero-warning-title{
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 600;
+    color: #991b1b;
+}
+
+.hero-warning-text{
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 400;
+    color: #dc2626;
+}
+
+.hero-tabs{
+    --bs-nav-link-color: #6b7280;
+    --bs-nav-link-hover-color: #374151;
+    --bs-nav-underline-link-active-color: #ea580c;
+}
+
+.hero-tabs .nav-link,
+.hero-tabs .nav-link.active{
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 600;
+}
+
+.hero-tab-content{
+    height: 350px;
+}
+
+.hero-ingredients{
+    background-image: linear-gradient(to bottom right, #fff7ed, #fffbeb);
+}
+
+.hero-ingredient-number{
+    width: 24px;
+    height: 24px;
+    background-color: #f97316;
+    color: white;
+    font-size: 12px;
+    line-height: 16px;
+    font-weight: 700;
+}
+
+.hero-ingredient-text{
+    color: #374151;
+}
+
+.hero-step-number{
+    width: 48px;
+    height: 48px;
+    background-color: #f97316;
+    color: white;
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: 700;
+}
+
+.hero-step-text{
+    color: #374151;
+}
+
+.hero-nutrition-item{
+    background-color: #f9fafb;
+}
+
+.hero-nutrition-icon{
+    width: 40px;
+    height: 40px;
+}
+
+.hero-nutrition-calories{
+    background-color: #ffedd5;
+    color: #ea580c;
+}
+
+.hero-nutrition-protein{
+    background-color: #dbeafe;
+    color: #2563eb;
+}
+
+.hero-nutrition-carbs{
+    background-color: #fef9c3;
+    color: #ca8a04;
+}
+
+.hero-nutrition-fat{
+    background-color: #fee2e2;
+    color: #dc2626;
+}
+
+.hero-nutrition-fiber{
+    background-color: #dcfce7;
+    color: #16a34a;
+}
+
+.hero-nutrition-sodium{
+    background-color: #fce7f3;
+    color: #db2777;
+}
+
+.hero-nutrition-label{
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 500;
+    color: #374151;
+}
+
+.hero-nutrition-value{
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: 700;
+    color: #111827;
+}
+
+.hero-tip{
+    background-color: #fffbeb;
+    border-left: 4px solid #fbbf24;
+}
+
+.hero-tip i{
+    font-size: 20px;
+    color: #d97706;
+}
+
+.hero-tip-text{
+    color: #374151;
+}
+
+.hero-try-btn{
+    background-image: linear-gradient(to right, #f97316, #ef4444);
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 600;
+    transition: transform 0.3s;
+}
+
+.hero-try-btn:hover{
+    transform: scale(1.05);
+}
+
+@media screen and (min-width: 992px) {
+    .hero-image,
+    .hero-content{
+        height: 750px;
+    }
+
+    .hero-content{
+        overflow-y: auto;
+    }
+}
+
+@media screen and (max-width: 1199px) {
+    .hero-tabs .nav-link,
+    .hero-tabs .nav-link.active{
+        font-size: 14px;
+        line-height: 20px;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .hero-title{
+        font-size: 24px;
+        line-height: 32px;
+    }
+
+    .hero-description{
+        font-size: 14px;
+        line-height: 20px;
+    }
+}

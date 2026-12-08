@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>EliteHomes- Your Dream Home</title>
+
+
+    <!--------------------Fonts-------------------------->
+
+
+    <!--------------------Font Awesome-------------------------->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!--------------------Bootstrap-------------------------->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <!--------------------Custom Styles-------------------------->
+    <link href="./style.css" rel="stylesheet">
+
+
+</head>
+
+<body>
+
+    <!--------------------------------------------Nav Bar-------------------------------------------->
+
+    <nav class="navbar navbar-expand-lg py-1 px-5 fixed-top shadow-sm">
+        <div class="container-fluid">
+
+            <div class="logo-content d-flex align-items-center gap-3">
+                <div class="logo-icon rounded-circle d-flex justify-content-center align-items-center">
+                    <i class="fa-solid fa-utensils text-white"></i>
+                </div>
+                <div class="logo-line">
+                    <h2 class="mb-0">What's For Dinner</h2>
+                    <p class="logo-subtext mb-0">Your daily meal inspiration</p>
+                </div>
+            </div>
+
+
+
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+
+            <div class="collapse navbar-collapse mt-3 mt-lg-0" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-2 pt-3 pt-lg-0">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#"><i class="fa-solid fa-house"></i></a>
+                    </li>
+
+
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#"><i class="fa-solid fa-utensils"></i></a>
+                    </li>
+
+
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#"><i
+                                class="fa-solid fa-bowl-food"></i></a>
+                    </li>
+
+
+                    <li class="nav-item profile">
+                        <img src="./Images/avatar-4.jpg" alt="Profile" class="rounded-circle">
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-------------------------------------------------------------------------------------------------------->
+
+    <!-----------------------------------------Hero---------------------------------------------------->
+    <section class="hero-page min-vh-100" id="hero-page">
+
+        <div class="hero-card m-auto overflow-hidden shadow-lg">
+            <div class="row g-0">
+                <div class="col-12 col-lg-5">
+
+                    <!----------------Image--------------------------------->
+                    <div class="hero-image position-relative">
+                        <img src="./Images/photo-1529692236671-f1f6cf9683ba.avif" class="w-100 h-100 object-fit-cover"
+                            alt="Burger">
+
+                        <!----------------Rating--------------------------------->
+                        <div class="hero-image-reviews-card position-absolute top-0 d-flex align-items-center 
+                        justify-content-center gap-2 px-3 py-1 rounded-pill bg-white ms-4 mt-4">
+                            <i class="hero-image-reviews-star fa-solid fa-star"></i>
+                            <p class="hero-image-reviews-rating mb-0">4.7</p>
+                            <p class="hero-image-reviews-total mb-0">(412 Reviews)</p>
+                        </div>
+
+                        <!----------------cooking Info--------------------------------->
+                        <div
+                            class="hero-image-info position-absolute bottom-0 row text-center bg-white p-3 start-0 end-0 m-4 rounded-4">
+                            <div class="col-4">
+                                <div class="hero-image-prep-time">
+                                    <i class="fa-solid fa-clock mb-2"></i>
+                                    <p class="hero-image-info-label mb-0">Prep Time</p>
+                                    <p class="hero-image-info-value mb-0">15 mins</p>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="hero-image-cook-time">
+                                    <i class="fa-solid fa-fire-burner mb-2"></i>
+                                    <p class="hero-image-info-label mb-0">Cook Time</p>
+                                    <p class="hero-image-info-value mb-0">240 mins</p>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="hero-image-servings">
+                                    <i class="fa-solid fa-users mb-2"></i>
+                                    <p class="hero-image-info-label mb-0">Servings</p>
+                                    <p class="hero-image-info-value mb-0">4 People</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                </div>
+
+
+                <div class="col-12 col-lg-7 hero-content p-4 p-lg-5">
+
+                    <!----------------Recipe Header--------------------------------->
+                    <div class="d-flex flex-column flex-md-row justify-content-between align-items-start gap-4 mb-4">
+                        <div>
+                            <div class="d-flex gap-2 mb-3">
+                                <span class="hero-badge hero-badge-easy badge rounded-pill px-3 py-1">Easy</span>
+                                <span class="hero-badge hero-badge-category badge rounded-pill px-3 py-1">Italian</span>
+                            </div>
+                            <h3 class="hero-title mb-2">Creamy Spaghetti Carbonara</h3>
+                            <p class="hero-description mb-0">A classic Italian pasta dish with eggs, cheese, and
+                                pancetta</p>
+                        </div>
+                        <div class="d-flex gap-2 order-first order-md-0 align-self-end align-self-md-center">
+                            <button
+                                class="hero-action-btn border-0 rounded-3 d-flex justify-content-center align-items-center">
+                                <i class="fa-solid fa-bookmark"></i>
+                            </button>
+                            <button
+                                class="hero-action-btn border-0 rounded-3 d-flex justify-content-center align-items-center">
+                                <i class="fa-solid fa-share-nodes"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!----------------Time Warning--------------------------------->
+                    <div class="hero-warning d-none align-items-center p-3 rounded-3 mb-4">
+                        <i class="fa-solid fa-triangle-exclamation me-3"></i>
+                        <div>
+                            <p class="hero-warning-title mb-0">Extended Preparation Time</p>
+                            <p class="hero-warning-text mb-0">This recipe requires more than 45 minutes to prepare. Plan
+                                accordingly!</p>
+                        </div>
+                    </div>
+
+                    <!----------------Tabs--------------------------------->
+                    <div class="border-bottom p-3 mb-4">
+                        <ul class="hero-tabs nav nav-underline nav-justified" id="recipe-tabs" role="tablist">
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link text-nowrap active" id="ingredients-tab" data-bs-toggle="tab"
+                                    data-bs-target="#ingredients-pane" type="button" role="tab"
+                                    aria-controls="ingredients-pane" aria-selected="true">
+                                    <i class="fa-solid fa-list-check me-2"></i>Ingredients
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link text-nowrap" id="instructions-tab" data-bs-toggle="tab"
+                                    data-bs-target="#instructions-pane" type="button" role="tab"
+                                    aria-controls="instructions-pane" aria-selected="false">
+                                    <i class="fa-solid fa-book-open me-2"></i>Instructions
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link text-nowrap" id="nutrition-tab" data-bs-toggle="tab"
+                                    data-bs-target="#nutrition-pane" type="button" role="tab"
+                                    aria-controls="nutrition-pane" aria-selected="false">
+                                    <i class="fa-solid fa-chart-pie me-2"></i>Nutrition
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link text-nowrap" id="tips-tab" data-bs-toggle="tab"
+                                    data-bs-target="#tips-pane" type="button" role="tab" aria-controls="tips-pane"
+                                    aria-selected="false">
+                                    <i class="fa-solid fa-lightbulb me-2"></i>Chef's Tips
+                                </button>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!----------------Tabs Content--------------------------------->
+                    <div class="hero-tab-content tab-content overflow-auto">
+
+                        <div class="tab-pane fade show active" id="ingredients-pane" role="tabpanel"
+                            aria-labelledby="ingredients-tab" tabindex="0">
+                            <div class="hero-ingredients rounded-4 p-4">
+                                <ul class="list-unstyled d-flex flex-column gap-3 mb-0">
+                                    <li class="d-flex align-items-start">
+                                        <span
+                                            class="hero-ingredient-number rounded-circle d-flex justify-content-center align-items-center flex-shrink-0 me-3">1</span>
+                                        <span class="hero-ingredient-text">400g spaghetti pasta</span>
+                                    </li>
+                                    <li class="d-flex align-items-start">
+                                        <span
+                                            class="hero-ingredient-number rounded-circle d-flex justify-content-center align-items-center flex-shrink-0 me-3">2</span>
+                                        <span class="hero-ingredient-text">200g pancetta or guanciale, diced</span>
+                                    </li>
+                                    <li class="d-flex align-items-start">
+                                        <span
+                                            class="hero-ingredient-number rounded-circle d-flex justify-content-center align-items-center flex-shrink-0 me-3">3</span>
+                                        <span class="hero-ingredient-text">4 large eggs</span>
+                                    </li>
+                                    <li class="d-flex align-items-start">
+                                        <span
+                                            class="hero-ingredient-number rounded-circle d-flex justify-content-center align-items-center flex-shrink-0 me-3">4</span>
+                                        <span class="hero-ingredient-text">100g Pecorino Romano cheese, grated</span>
+                                    </li>
+                                    <li class="d-flex align-items-start">
+                                        <span
+                                            class="hero-ingredient-number rounded-circle d-flex justify-content-center align-items-center flex-shrink-0 me-3">5</span>
+                                        <span class="hero-ingredient-text">50g Parmesan cheese, grated</span>
+                                    </li>
+                                    <li class="d-flex align-items-start">
+                                        <span
+                                            class="hero-ingredient-number rounded-circle d-flex justify-content-center align-items-center flex-shrink-0 me-3">6</span>
+                                        <span class="hero-ingredient-text">Freshly ground black pepper</span>
+                                    </li>
+                                    <li class="d-flex align-items-start">
+                                        <span
+                                            class="hero-ingredient-number rounded-circle d-flex justify-content-center align-items-center flex-shrink-0 me-3">7</span>
+                                        <span class="hero-ingredient-text">Salt for pasta water</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="tab-pane fade" id="instructions-pane" role="tabpanel"
+                            aria-labelledby="instructions-tab" tabindex="0">
+                            <div class=" hero-steps d-flex flex-column gap-4">
+                                <div class="d-flex align-items-start">
+                                    <span
+                                        class="hero-step-number rounded-4 d-flex justify-content-center align-items-center flex-shrink-0 me-3">1</span>
+                                    <p class="hero-step-text mb-0 pt-2">Bring a large pot of salted water to boil. Cook
+                                        spaghetti according to package directions until al dente.</p>
+                                </div>
+                                <div class="d-flex align-items-start">
+                                    <span
+                                        class="hero-step-number rounded-4 d-flex justify-content-center align-items-center flex-shrink-0 me-3">2</span>
+                                    <p class="hero-step-text mb-0 pt-2">While pasta cooks, heat a large skillet over
+                                        medium heat. Add diced pancetta and cook until crispy, about 5-7 minutes.</p>
+                                </div>
+                                <div class="d-flex align-items-start">
+                                    <span
+                                        class="hero-step-number rounded-4 d-flex justify-content-center align-items-center flex-shrink-0 me-3">3</span>
+                                    <p class="hero-step-text mb-0 pt-2">In a bowl, whisk together eggs, grated Pecorino
+                                        Romano, and Parmesan cheese. Add plenty of freshly ground black pepper.</p>
+                                </div>
+                                <div class="d-flex align-items-start">
+                                    <span
+                                        class="hero-step-number rounded-4 d-flex justify-content-center align-items-center flex-shrink-0 me-3">4</span>
+                                    <p class="hero-step-text mb-0 pt-2">Reserve 1 cup of pasta cooking water before
+                                        draining. Drain pasta and immediately add to the skillet with pancetta.</p>
+                                </div>
+                                <div class="d-flex align-items-start">
+                                    <span
+                                        class="hero-step-number rounded-4 d-flex justify-content-center align-items-center flex-shrink-0 me-3">5</span>
+                                    <p class="hero-step-text mb-0 pt-2">Remove skillet from heat. Quickly pour in egg
+                                        mixture while tossing pasta vigorously. Add reserved pasta water as needed to
+                                        create a creamy sauce.</p>
+                                </div>
+                                <div class="d-flex align-items-start">
+                                    <span
+                                        class="hero-step-number rounded-4 d-flex justify-content-center align-items-center flex-shrink-0 me-3">6</span>
+                                    <p class="hero-step-text mb-0 pt-2">Serve immediately with extra cheese and black
+                                        pepper on top. Enjoy your authentic carbonara!</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tab-pane fade" id="nutrition-pane" role="tabpanel" aria-labelledby="nutrition-tab"
+                            tabindex="0">
+                            <div class="row g-3">
+                                <div class="col-12 col-md-6">
+                                    <div
+                                        class="hero-nutrition-item d-flex justify-content-between align-items-center p-3 rounded-3">
+                                        <div class="d-flex align-items-center">
+                                            <span
+                                                class="hero-nutrition-icon hero-nutrition-calories rounded-2 d-flex justify-content-center align-items-center me-3"><i
+                                                    class="fa-solid fa-fire"></i></span>
+                                            <span class="hero-nutrition-label">Calories</span>
+                                        </div>
+                                        <span class="hero-nutrition-value">520 kcal</span>
+                                    </div>
+                                </div>
+                                <div class="col-12 col-md-6">
+                                    <div
+                                        class="hero-nutrition-item d-flex justify-content-between align-items-center p-3 rounded-3">
+                                        <div class="d-flex align-items-center">
+                                            <span
+                                                class="hero-nutrition-icon hero-nutrition-protein rounded-2 d-flex justify-content-center align-items-center me-3"><i
+                                                    class="fa-solid fa-dumbbell"></i></span>
+                                            <span class="hero-nutrition-label">Protein</span>
+                                        </div>
+                                        <span class="hero-nutrition-value">28g</span>
+                                    </div>
+                                </div>
+                                <div class="col-12 col-md-6">
+                                    <div
+                                        class="hero-nutrition-item d-flex justify-content-between align-items-center p-3 rounded-3">
+                                        <div class="d-flex align-items-center">
+                                            <span
+                                                class="hero-nutrition-icon hero-nutrition-carbs rounded-2 d-flex justify-content-center align-items-center me-3"><i
+                                                    class="fa-solid fa-wheat-awn"></i></span>
+                                            <span class="hero-nutrition-label">Carbohydrates</span>
+                                        </div>
+                                        <span class="hero-nutrition-value">62g</span>
+                                    </div>
+                                </div>
+                                <div class="col-12 col-md-6">
+                                    <div
+                                        class="hero-nutrition-item d-flex justify-content-between align-items-center p-3 rounded-3">
+                                        <div class="d-flex align-items-center">
+                                            <span
+                                                class="hero-nutrition-icon hero-nutrition-fat rounded-2 d-flex justify-content-center align-items-center me-3"><i
+                                                    class="fa-solid fa-droplet"></i></span>
+                                            <span class="hero-nutrition-label">Fat</span>
+                                        </div>
+                                        <span class="hero-nutrition-value">18g</span>
+                                    </div>
+                                </div>
+                                <div class="col-12 col-md-6">
+                                    <div
+                                        class="hero-nutrition-item d-flex justify-content-between align-items-center p-3 rounded-3">
+                                        <div class="d-flex align-items-center">
+                                            <span
+                                                class="hero-nutrition-icon hero-nutrition-fiber rounded-2 d-flex justify-content-center align-items-center me-3"><i
+                                                    class="fa-solid fa-seedling"></i></span>
+                                            <span class="hero-nutrition-label">Fiber</span>
+                                        </div>
+                                        <span class="hero-nutrition-value">3g</span>
+                                    </div>
+                                </div>
+                                <div class="col-12 col-md-6">
+                                    <div
+                                        class="hero-nutrition-item d-flex justify-content-between align-items-center p-3 rounded-3">
+                                        <div class="d-flex align-items-center">
+                                            <span
+                                                class="hero-nutrition-icon hero-nutrition-sodium rounded-2 d-flex justify-content-center align-items-center me-3"><i
+                                                    class="fa-solid fa-cube"></i></span>
+                                            <span class="hero-nutrition-label">Sodium</span>
+                                        </div>
+                                        <span class="hero-nutrition-value">680mg</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tab-pane fade" id="tips-pane" role="tabpanel" aria-labelledby="tips-tab"
+                            tabindex="0">
+                            <div class="hero-tips d-flex flex-column gap-3">
+                                <div class="hero-tip d-flex align-items-start p-3 rounded-3">
+                                    <i class="fa-solid fa-circle-check me-3 mt-1"></i>
+                                    <p class="hero-tip-text mb-0">Use room temperature eggs for a smoother sauce
+                                        consistency</p>
+                                </div>
+                                <div class="hero-tip d-flex align-items-start p-3 rounded-3">
+                                    <i class="fa-solid fa-circle-check me-3 mt-1"></i>
+                                    <p class="hero-tip-text mb-0">Work quickly when mixing eggs with hot pasta to avoid
+                                        scrambling</p>
+                                </div>
+                                <div class="hero-tip d-flex align-items-start p-3 rounded-3">
+                                    <i class="fa-solid fa-circle-check me-3 mt-1"></i>
+                                    <p class="hero-tip-text mb-0">Reserve extra pasta water - it's the secret to perfect
+                                        creaminess</p>
+                                </div>
+                                <div class="hero-tip d-flex align-items-start p-3 rounded-3">
+                                    <i class="fa-solid fa-circle-check me-3 mt-1"></i>
+                                    <p class="hero-tip-text mb-0">Freshly grated cheese makes all the difference in
+                                        flavor</p>
+                                </div>
+                                <div class="hero-tip d-flex align-items-start p-3 rounded-3">
+                                    <i class="fa-solid fa-circle-check me-3 mt-1"></i>
+                                    <p class="hero-tip-text mb-0">Never add cream - authentic carbonara is made with
+                                        eggs only</p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!----------------Try Another--------------------------------->
+                    <div class="d-flex align-items-center mt-5 pt-4 border-top">
+                        <button class="hero-try-btn border-0 text-white rounded-3 px-4 py-3" onclick="trybutton()">
+                            <i class="fa-solid fa-rotate me-2"></i>Try Another Recipe
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+
+
+    <!--------------------------------------------------------------------------->
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+
+        <script src="./main.js"></script>
+</body>
+
+</html>
